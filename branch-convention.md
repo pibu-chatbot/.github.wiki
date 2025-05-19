@@ -17,5 +17,7 @@
 > - main 브랜치에서 수정 사항이 생길 경우 hotfix 브랜치에서 코드 수정 <br/>
 
 
-### reference
+<br/><br/>
+
+### Reference
 - [git flow 이해하기](https://goo-gy.github.io/2022-07-24-git-flow)
