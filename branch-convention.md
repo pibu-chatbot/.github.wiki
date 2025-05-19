@@ -15,3 +15,7 @@
 > - 새 버전에 대한 개발이 마무리된다면 develop 브랜치의 코드를 release 브랜치로 merge하여 새 버전 개발을 마무리함 <br/>
 > - release 브랜치에 있는 코드는 main 브랜치로 merge하기 위해 pr을 보내고, 모든 팀원이 accept해야 함 <br/>
 > - main 브랜치에서 수정 사항이 생길 경우 hotfix 브랜치에서 코드 수정 <br/>
+
+
+### reference
+- [git flow 이해하기](https://goo-gy.github.io/2022-07-24-git-flow)
